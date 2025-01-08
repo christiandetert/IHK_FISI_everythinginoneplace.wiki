@@ -100,7 +100,7 @@ Ob eine Umsatzrentabilität gut ist, hängt von der Branche ab, in der ein Unter
 
 Ein Umsatzrentabilität-Richtwert ist 5 %, ab hier spricht man von einem guten Ergebnis. Ab 10 % Umsatzrentabilität gehören Sie in fast allen Branchen zu der Spitzengruppe. Sollten Ihre Umsatzerlöse unter 5 % sein, dann sollten Sie der niedrigen Rentabilität auf den Grund gehen. Hier helfen häufig eine Unternehmensanalyse und eine damit einhergehende [Bilanzanalyse](https://www.lexware.de/wissen/unternehmensfuehrung/bilanzanalyse/).
 
-##Umsatz
+## Umsatz
 
 Das Fundament jedes Unternehmens, Selbstständigen und Freiberuflers ist die Kenntnis der wichtigsten finanzmathematischen und betriebswirtschaftlichen Kennzahlen. Denn nur so können Sie Ihre betrieblichen Kosten, Umsätze und Gewinne berechnen und damit planen. Erfahren Sie in diesem Beitrag, was man unter Umsatz versteht.
 
