@@ -1,6 +1,6 @@
 # IHK-Berlin Infos
 
-Fachinformatiker/-in für Systemintegration
+## Fachinformatiker/-in für Systemintegration
 siehe auch [IT-Berufe](https://www.ihk.de/berlin/pruefungen-lehrgaenge/pruefungen/ausbildungspruefungen/pruefungsinformationen-fuer-einzelne-ausbildungsberufe/itberufe)
 Hier finden Sie alle prüfungsrelevanten Unterlagen zu Ihrer Abschlussprüfung:
 
