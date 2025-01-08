@@ -42,7 +42,7 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 ### Kennzahlen
 
 | Kennzahl | Formel | Bedeutung | Link |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Wirtschaftlichkeit | Ertrag/Aufwand oder Leistung/Kosten | Zahl = 1 oder Größer = Gewinn / kleiner als 1 = Verlust |  |
 | Eigenkapitalrentabilität | Gewinn*100/Eigenkapital | Faktor in % |  |
 | Umsatz-Rentabilität | Gewinn*100/Umsatzerlöse | 
