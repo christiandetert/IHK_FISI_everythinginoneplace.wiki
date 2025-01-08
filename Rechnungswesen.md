@@ -20,7 +20,7 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 | stellt den Gesetzgeber zufrieden | wird zu Steuerungszwecken genutzt |
 
 
-# 1. Die Geschäftsbuchführung = Externe Buchführung
+## 1. Die Geschäftsbuchführung = Externe Buchführung
 
 * Dient der systematischen Erfassung aller Geschäftsprozesse (also aller Geschäftsfälle)
 * Liefert eine Übersicht aller Vermögensgegenstände und aller Schulden
@@ -39,6 +39,18 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 * Buchführungspflicht (einfach und doppelte Buchführung) = **HGB**
 * Grundsätze ordnungsmäßiger Buchführung = **GoB**
 
+### Kennzahlen
+
+| Kennzahl | Formel | Bedeutung | Link |
+| --- | --- | --- |
+| Wirtschaftlichkeit | Ertrag/Aufwand oder Leistung/Kosten | Zahl = 1 oder Größer = Gewinn / kleiner als 1 = Verlust |  |
+| Eigenkapitalrentabilität | Gewinn*100/Eigenkapital | Faktor in % |  |
+| Umsatz-Rentabilität | Gewinn*100/Umsatzerlöse | 
+
+
+
+
+Begriffe & Vokabeln
 
 
 
