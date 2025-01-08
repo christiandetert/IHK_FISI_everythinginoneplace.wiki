@@ -48,8 +48,26 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 | Umsatz-Rentabilität | Gewinn*100/Umsatzerlöse | Faktor in % | [im Detail](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Definitionen#umsatzrentabilit%C3%A4t) |
 
 
+## 2. Kosten- und Leistungsrechnung (KLR - interne Buchführung)
 
-Begriffe & Vokabeln
+* Stellt fest welche Kosten entstanden sind
+* Stellt fest WO die Kosten entstanden sind
+* Stellt fest in welcher Höhe die Kosten einem Auftrage zu zurechnen sind und welche Zuschläge für allgemeine Kiste zu erheben sind
+* Liefert Unterlagen für die BWA und Controlling
+
+## 3. Betriebswirtschaftliche Auswertung & Controlling
+* Stellt fest, ob der Betrieb im Vergleich zu den Vorjahren eine genügend hohe Rendite erwirtschaftet hat (Verzinsung des EK)
+* Stellt die Wirtschaftlichkeit bzw. Produktivität des Betriebes fest
+* Liefert wichtige Zahlenmaterial für betriebliche Entscheidungen (Jetzt und in Zukunft)
+
+
+## Begriffe, Vokabeln & Abkürzungen:
+
+| 1 | 2 | 3 |
+|- |- |- |
+|KLR|Kosten- Leistungsrechnung| interne Buchführung|
+|BWA|Betriebswirtschaftliche Auswertung| interne Buchführung|
+|EK|Eigenkapital||
 
 
 
