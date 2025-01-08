@@ -1,5 +1,3 @@
-# Definitionen: 
-
 ## Eigenkapitalrentabilität:
 
 Die Eigenkapitalrentabilität (auch: Eigenkapitalrendite und Return on Equity) gibt das Verhältnis zwischen eingesetztem Eigenkapital und Gewinn (Jahresüberschuss) eines Unternehmens an. Daran lässt sich erkennen, wie stark sich eingesetztes Eigenkapital in einem bestimmten Zeitraum verzinst hat. Oder anders ausgedrückt: Sie spiegelt wider, wie effektiv ein Unternehmen sein Eigenkapital nutzt, um Gewinne zu erzielen. Investorinnen und Investoren kann sie einen ersten Hinweis darauf geben, ob sich die Investition lohnt.
