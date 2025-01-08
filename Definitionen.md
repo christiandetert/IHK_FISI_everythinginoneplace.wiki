@@ -45,15 +45,14 @@ Wichtige Hinweise:
 
 Die Umsatzrentabilität ist eine wichtige Kennzahl für Unternehmen, da sie darüber Auskunft gibt, wie effizient ein Unternehmen arbeitet. Es gibt viele alternative Bezeichnungen für die Umsatzrentabilität, diese sind zum Beispiel: Umsatzrendite, Profit Margin, Net Profit Margin, Net Margin, Return of Sales, Nettomarge und Umsatzmarge. Im deutschen Sprachgebrauch wird neben der Umsatzrentabilität meist der Begriff Umsatzrendite verwendet.
 
-Zusammenfassung
-Umsatzrentabilität im Überblick
+### Zusammenfassung Umsatzrentabilität im Überblick
 
     Kennzahl, um zu erkennen, wie produktiv ein Unternehmen arbeitet.
     Bildet über eine oder mehrere Perioden die Effizienz eines Unternehmens ab.
     Es werden nur Umsätze berücksichtigt, die aus der gewöhnlichen Geschäftstätigkeit erzielt werden.
     Die Umsatzrentabilität genügt nicht, um die Wirtschaftlichkeit eines ganzen Unternehmens zu beurteilen.
 
-Definition
+### Definition
 Was ist die Umsatzrentabilität
 
 Mit der Umsatzrentabilität wird das prozentuale Verhältnis zwischen Gewinn und [Umsatz](https://www.lexware.de/wissen/unternehmerlexikon/umsatz/) eines Unternehmens dargestellt. Das Ergebnis aus dieser Berechnung zeigt, wie effizient ein Unternehmen arbeitet, d.h. wie viel Gewinn von einem erzielten Euro Umsatz beim Unternehmen verbleibt.
@@ -63,6 +62,7 @@ Die Kennzahl wird dabei intern (Geschäftsführung) als auch extern (Banken, Inv
 Mögliche Gewinn- oder Verlustvorträge bleiben bei der Berechnung unberücksichtigt.
 Umsatzrentabilität berechnen
 
+### Berechnung
 Die Umsatzrentabilität wird nach einer einfachen Formel berechnet, diese lautet:
 
 Umsatzrentabilität (in %) = Gewinn / Umsatz x 100
