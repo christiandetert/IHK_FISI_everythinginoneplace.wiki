@@ -45,7 +45,7 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 | --- | --- | --- | --- |
 | Wirtschaftlichkeit | Ertrag/Aufwand oder Leistung/Kosten | Zahl = 1 oder Größer = Gewinn / kleiner als 1 = Verlust |  |
 | Eigenkapitalrentabilität | Gewinn*100/Eigenkapital | Faktor in % | [im Detail](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Definitionen#eigenkapitalrentabilit%C3%A4t) |
-| Umsatz-Rentabilität | Gewinn*100/Umsatzerlöse | Faktor in % | [im Detail](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Definitionen#umsatzrentabilit%C3%A4t) |
+| Umsatz-Rentabilität | Gewinn*100/Umsatzerlöse | Faktor in % - Gibt an, wie hoch der Gewinn gesamt am Umsatzerlös ist | [im Detail](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Definitionen#umsatzrentabilit%C3%A4t) |
 
 
 ## 2. Kosten- und Leistungsrechnung (KLR - interne Buchführung)
@@ -61,7 +61,62 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 * Liefert wichtige Zahlenmaterial für betriebliche Entscheidungen (Jetzt und in Zukunft)
 
 
-## Begriffe, Vokabeln & Abkürzungen:
+# Markt & Marktarten
+
+## Allgemeine Beschreibung
+
+Ein Markt entsteht überall dort, wo Angebot und Nachfrage aufeinandertreffen. Verbraucher (Haushalte) suchen nach den günstigsten Gütern, und Unternehmen bieten diese an. Märkte können räumlich und zeitlich begrenzt sein, wie z. B. Wochenmärkte, oder unabhängig vom Ort existieren, wie bei Autohändlern. Auf dem Markt konkurrieren Anbieter und manchmal auch Nachfrager um die Güter. Der Markt ist somit der Ort des Tausches, an dem Angebot und Nachfrage zusammenkommen.
+
+![grafik](https://github.com/user-attachments/assets/5cd1783b-f019-470b-a8b6-3c57786020f6)
+
+## Marktarten
+
+![grafik](https://github.com/user-attachments/assets/277fe04f-033d-4ce4-a618-994f3a2d2fc8)
+
+### Weitere Marktarten und ihre Unterscheidung:
+
+
+- Nach räumlichen Aspekten:
+  - regionale Märkte
+  - nationale Märkte
+  - europäische Märkte
+  - internationale Märkte
+
+- Aufteilung des Waren-/Gütermarktes
+  - Rohstoffmarkt
+  - Investitionsgütermarkt
+  - Konsumgütermarkt
+  - Arzneimittelmarkt
+  - Lebensmittelmarkt
+  - Baumaschinenmarkt
+  - Lederwarenmarkt
+  - Automarkt
+  - usw.
+
+- Aufteilung des Dienstleistungsmarktes
+  - Finanzmarkt
+  - Versicherungsmarkt
+  - sonstige Dienstleistungen wie z. B.:
+    - Ärzte
+    - Rechtsanwälte
+    - Steuerberater
+    - Apotheker
+    - Gebäudereiniger
+    - Fachinformatiker
+    - usw.
+
+## Marktgleichgewicht
+
+Entspricht die von den Anbietern eines Gutes zu einem bestimmten Preis 
+angebotene Menge genau der Menge, die von den Nachfragern abgenommen wird, 
+befindet sich der Markt im Gleichgewicht. Der Preis, zu dem alle Anbieter ihre Waren 
+an die Nachfrager abgeben, nennt sich Gleichgewichtspreis.
+
+![grafik](https://github.com/user-attachments/assets/cd5c8c3d-4c45-4336-ae38-b6049899b735)
+
+
+
+# Begriffe, Vokabeln & Abkürzungen:
 
 | 1 | 2 | 3 |
 |- |- |- |
