@@ -44,9 +44,8 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 | Kennzahl | Formel | Bedeutung | Link |
 | --- | --- | --- | --- |
 | Wirtschaftlichkeit | Ertrag/Aufwand oder Leistung/Kosten | Zahl = 1 oder Größer = Gewinn / kleiner als 1 = Verlust |  |
-| Eigenkapitalrentabilität | Gewinn*100/Eigenkapital | Faktor in % |  |
-| Umsatz-Rentabilität | Gewinn*100/Umsatzerlöse | 
-
+| Eigenkapitalrentabilität | Gewinn*100/Eigenkapital | Faktor in % | [im Detail](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Definitionen#eigenkapitalrentabilit%C3%A4t) |
+| Umsatz-Rentabilität | Gewinn*100/Umsatzerlöse | Faktor in % | [im Detail](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Definitionen#umsatzrentabilit%C3%A4t) |
 
 
 
