@@ -99,3 +99,83 @@ Was ist eine gute Umsatzrentabilität?
 Ob eine Umsatzrentabilität gut ist, hängt von der Branche ab, in der ein Unternehmen tätig ist. Beispielsweise erzielen klassische Lebensmittelunternehmen meist deutlich geringere Umsatzrendite als Chemiebetriebe. Wie gut Ihre eigene Umsatzrentabilität innerhalb der Branche ist, können Sie herausfinden, indem Sie einen Blick auf Ihre Konkurrenz werfen. Dies ist selbstverständlich nicht in allen Branchen möglich und deshalb wollen wir Ihnen ein paar Zahlen an die Hand geben.
 
 Ein Umsatzrentabilität-Richtwert ist 5 %, ab hier spricht man von einem guten Ergebnis. Ab 10 % Umsatzrentabilität gehören Sie in fast allen Branchen zu der Spitzengruppe. Sollten Ihre Umsatzerlöse unter 5 % sein, dann sollten Sie der niedrigen Rentabilität auf den Grund gehen. Hier helfen häufig eine Unternehmensanalyse und eine damit einhergehende [Bilanzanalyse](https://www.lexware.de/wissen/unternehmensfuehrung/bilanzanalyse/).
+
+##Umsatz
+
+Das Fundament jedes Unternehmens, Selbstständigen und Freiberuflers ist die Kenntnis der wichtigsten finanzmathematischen und betriebswirtschaftlichen Kennzahlen. Denn nur so können Sie Ihre betrieblichen Kosten, Umsätze und Gewinne berechnen und damit planen. Erfahren Sie in diesem Beitrag, was man unter Umsatz versteht.
+
+
+Zusammenfassung
+Umsatz im Überblick
+
+    Der Umsatz ist einer der wichtigsten Indikatoren, wie gesund ein Unternehmen ist und wie gut seine Produkte oder Dienstleistungen bei den Kunden ankommen.
+    Für die langfristige finanzielle Gesundheit eines Unternehmens sollte man die Kennzahl "Umsatz" immer im Blick behalten.
+    Um herauszufinden, wie viel Gewinn man erzielt, muss man all seine Kosten kennen. Nur so kann man seinen Gewinn und seine [Rentabilität](https://www.lexware.de/wissen/unternehmerlexikon/rentabilitaet/) richtig einschätzen.
+    Um den Umsatz zu steigern und somit schließlich weitere Gewinne zu erzielen, gibt es verschiedene Strategien, wie zum Beispiel Marketingkampagnen, Produktbündelungen oder Preisnachlässe.
+    Eine regelmäßige Analyse der Umsatzzahlen hilft, Trends und Veränderungen zu erkennen. Auf dieser Grundlage kann man gezielt Maßnahmen ergreifen.
+    Unternehmen mit einem Jahresumsatz von über 22.000 Euro müssen Umsatzsteuer abführen. Liegt der Umsatz unter 22.000 Euro, kann sich ein Unternehmer beim Finanzamt umsatzsteuerlich als Kleinunternehmer nach § 19 UStG registrieren lassen.
+
+Definition
+Was bedeutet der Begriff Umsatz?
+
+Umsatz, auch Umsatzerlös oder einfach Erlös genannt, ist ein Begriff der Betriebswirtschaftslehre und bezeichnet den Gesamtbetrag der Einnahmen, die ein Unternehmen durch den Verkauf von Waren oder Dienstleistungen in einem bestimmten Zeitraum erzielt. Der Umsatz ist ein Indikator für die finanzielle Leistungsfähigkeit eines Unternehmens und hilft ähnlich wie die Bilanzsumme bei der Beurteilung der Rentabilität und des Wachstums.
+Welche Umsatzarten gibt es?
+
+Man unterscheidet zwischen verschiedenen Umsatzarten, darunter:
+
+    Nettoumsatz: Der Nettoumsatz ist der Umsatz nach Abzug von Retouren, Preisnachlässen und Rabatten. Der Nettoumsatz zeigt die tatsächlichen Einnahmen, die ein Unternehmen aus dem Verkauf seiner Produkte oder Dienstleistungen erzielt hat.
+    Bruttoumsatz: Der Bruttoumsatz ist der Gesamtumsatz ohne Abzug von Retouren, Preisnachlässen oder Rabatten. Der Gesamtumsatz gibt einen Überblick über den gesamten Ertrag, den ein Unternehmen erzielt hat, bevor die genannten Abzüge berücksichtigt werden.
+    [Deckungsbeitrag](https://www.lexware.de/wissen/buchhaltung-finanzen/deckungsbeitrag/): Der Deckungsbeitrag ist der Umsatz, der nach Abzug der variablen Kosten übrigbleibt. Er wird verwendet, um zu ermitteln, wie viel Geld ein Unternehmen zur Deckung seiner Fixkosten und zur Erzielung von Gewinn zur Verfügung stehen.
+
+
+
+Die Umsatzsteuer ist eine indirekte Steuer, die auf den Verkauf von Waren und Dienstleistungen erhoben wird und von Unternehmen an das Finanzamt monatlich, vierteljährlich oder jährlich abgeführt wird. In der Regel wird die Umsatzsteuer auf den Verkaufspreis aufgeschlagen und vom Kunden gezahlt.
+Wann müssen Unternehmen Umsatzsteuer bezahlen?
+
+Unternehmen müssen die Umsatzsteuer in dem Land abführen, in dem sie ansässig sind oder in dem sie ihre Waren oder Dienstleistungen verkaufen, sofern sie die gesetzlichen Umsatzschwellen überschreiten oder anderweitig steuerpflichtig sind.
+Kleinunternehmerregelung für Neugründungen
+
+Für Gründer gilt: Wenn die Umsätze im ersten Jahr 22.000 Euro und im zweiten Jahr 50.000 Euro nicht übersteigen, können Freiberufler, Selbstständige und Unternehmer umsatzsteuerlich die [Kleinunternehmerregelung](https://www.lexware.de/wissen/buchhaltung-finanzen/kleinunternehmerregelung/) nach § 19 UStG in Anspruch nehmen. In diesem Fall dürfen sie die Umsatzsteuer in ihren Rechnungen nicht ausweisen. Der Nachteil: Sie können entsprechend auch keine [Vorsteuer](https://www.lexware.de/wissen/buchhaltung-finanzen/vorsteuer/) aus Eingangsrechnungen geltend machen, um ihre Steuerlast zu senken.
+Gewinn versus Umsatz – was ist der Unterschied?
+
+Obwohl die Begriffe Gewinn und Umsatz teilweise synonym verwendet werden, haben sie verschiedene Bedeutungen.
+
+Gemäß Definition stellt der Umsatz die Gesamteinnahmen eines Unternehmens dar, ohne Berücksichtigung der Ausgaben.
+
+Der Gewinn hingegen beschreibt den verbleibenden Teil des Umsatzes, der nach der Kostendeckung übrig bleibt.
+
+Auch als Erlös bekannt gibt der Umsatz Aufschluss darüber, wie viel Geld ein Unternehmen innerhalb eines festgelegten Zeitraums eingenommen hat. Dabei steht lediglich das generierte Einkommen im Fokus.
+
+Die Umsatzformel lautet:
+
+Umsatz = Preis aller Produkte und Dienstleistungen x Absatzmenge*
+
+*Die Absatzmenge alle verkauften (abgesetzten) Einheiten des Produkts oder der Dienstleistung.
+
+Beispiel: Ein Unternehmen bietet ein Produkt zum Preis von 10 Euro an und verkauft davon 20.000 Stück im Jahr.
+
+Der Jahresumsatz beträgt also:
+
+10 € x 20.000 = 200.000 €
+Wie errechnet man den Gewinn?
+
+Jede Firma hat Ausgaben, wie zum Beispiel Kosten für Produktentwicklung, Mitarbeiter, Miete und Vertrieb. Zu diesen Faktoren kommen Steuerabgaben. Zieht man all diese Ausgaben vom Umsatz ab, ergibt sich der Gewinn.
+
+Die Gewinnformel lautet:
+
+Gewinn = Umsatz – Kosten
+
+Beispiel: Ein Unternehmen erzielt mit dem Verkauf eines Produkts im Jahr 200.000 € Umsatz. An der Entwicklung des Produkts arbeiteten zwei Mitarbeiter in besagtem Jahr in [Vollzeit](https://www.lexware.de/wissen/unternehmerlexikon/vollzeit/) (Lohnkosten: 100.000 €). Die Produktion kostete 15.000 €. Das Büro, in dem sie arbeiteten, und die sonstigen Arbeitsmittel verursachten Ausgaben in Höhe von 10.000 €. Für Vertrieb und Vermarktung des Produkts wurden ebenfalls noch Kosten fällig (30.000 €).
+
+Der Gewinn daraus errechnet sich wie folgt:
+
+200.000 Euro - (100.000 Euro + 10.000 Euro + 15.000 Euro + 30.000 Euro) = 200.000 Euro - 155.000 Euro = 45.000 Euro
+
+Wichtig: Um das Beispiel leicht verständlich zu halten, bleiben hier die Steuern unberücksichtigt.
+
+Bleibt trotz stabilen oder gewachsenen Umsätzen unter dem Strich kein oder nur ein sehr kleiner Gewinn, liegt das an zu hohen Ausgaben. Hier empfiehlt es sich, für bestimmte Warengruppen oder Dienstleistungen Kostenstellen anzulegen und wirklich jeden Cent zu erfassen, der zur Erbringung eines bestimmten Umsatzes notwendig ist. Nur mit solchen Kostenstellen lassen sich zu hohe Ausgaben lokalisieren und man kann gegenwirken.
+Wie berechnet man den Umsatz in der Bilanz?
+
+Der Umsatz wird im Rahmen der Gewinn- und Verlustrechnung ([GuV](https://www.lexware.de/wissen/buchhaltung-finanzen/guv/)) ermittelt. Die Gewinn- und Verlustrechnung ist Teil der Bilanz. § 277 des [Handelsgesetzbuches](https://www.lexware.de/wissen/unternehmerlexikon/hgb-handelsgesetzbuch/) (HGB) legt dabei fest, wie die Umsatzermittlung erfolgt:
+
+Hierbei werden die Erlöse aus Verkäufen von Waren oder Dienstleistungen addiert, Skonti, Rabatte, Umsatzsteuer und andere mit den Umsätzen verbundene Steuern werden davon abgezogen. Das Ergebnis ist der Umsatzerlös, der in die [Bilanz](https://www.lexware.de/wissen/buchhaltung-finanzen/bilanz/) einfließt.
