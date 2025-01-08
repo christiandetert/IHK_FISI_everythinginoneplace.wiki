@@ -20,7 +20,7 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 | stellt den Gesetzgeber zufrieden | wird zu Steuerungszwecken genutzt |
 
 
-## 1. Die Geschäftsbuchführung = Externe Buchführung
+# 1. Die Geschäftsbuchführung = Externe Buchführung
 
 * Dient der systematischen Erfassung aller Geschäftsprozesse (also aller Geschäftsfälle)
 * Liefert eine Übersicht aller Vermögensgegenstände und aller Schulden
