@@ -53,7 +53,7 @@ Die Umsatzrentabilität ist eine wichtige Kennzahl für Unternehmen, da sie dar�
 ### Definition
 Was ist die Umsatzrentabilität
 
-Mit der Umsatzrentabilität wird das prozentuale Verhältnis zwischen Gewinn und [Umsatz](https://www.lexware.de/wissen/unternehmerlexikon/umsatz/) eines Unternehmens dargestellt. Das Ergebnis aus dieser Berechnung zeigt, wie effizient ein Unternehmen arbeitet, d.h. wie viel Gewinn von einem erzielten Euro Umsatz beim Unternehmen verbleibt.
+Mit der Umsatzrentabilität wird das prozentuale Verhältnis zwischen Gewinn und [Umsatz](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Definitionen#umsatz) eines Unternehmens dargestellt. Das Ergebnis aus dieser Berechnung zeigt, wie effizient ein Unternehmen arbeitet, d.h. wie viel Gewinn von einem erzielten Euro Umsatz beim Unternehmen verbleibt.
 
 Die Kennzahl wird dabei intern (Geschäftsführung) als auch extern (Banken, Investoren, große Kunden und Lieferanten) analysiert und bewertet. Es ist eine wichtige Kennziffer für die Bonitätsbewertung eines Unternehmens.
 
