@@ -29,21 +29,37 @@ Manchmal werden auch thematisch zusammenhängende Dateien als "Datenbank" bezeic
 
 
 
+
+
+
 |Befehl|Funktion|Info|Link|
 |-|-|-|-|
 |mysql --user=root| startet mysql als Admin| ![grafik](https://github.com/user-attachments/assets/a89475f3-cd4a-412b-b483-69706840440c)| Link |
 |create database auftrag;|erstellt eine neue database|![grafik](https://github.com/user-attachments/assets/a47eee05-bcc4-4d87-a0c2-25d6bd5ad4ae)|Link|
 |show databases;|zeigt alle existierenden databases an|![grafik](https://github.com/user-attachments/assets/f1f6125b-54fe-494b-88a2-b4ab2d0772b7)|Link|
 |USE auftrag;|wählt die Datenbank auftrag aus|![grafik](https://github.com/user-attachments/assets/a0b55316-f6a4-4010-ac40-db577470920f)|Link|
-|show tables;|zeigt alle Tabellen im der aktuell ausgewählten database an|![grafik](https://github.com/user-attachments/assets/a5c8efa9-045b-4d06-af62-ef214b3e45cf)|-|
+|an der Stelle haben wir einen vorgefertigten Datensatz eingespielt||-|Den Datensatz findest du [hier](https://github.com/christiandetert/IHK_FISI_everythinginoneplace/wiki/Datenbanken#datensatz).|
+|show tables;|zeigt alle Tabellen im der aktuell ausgewählten database an|![grafik](https://github.com/user-attachments/assets/a5c8efa9-045b-4d06-af62-ef214b3e45cf)|Link|
+|select * from Kunde;|Zeigt alle Spalten von Kunde an|![grafik](https://github.com/user-attachments/assets/35b43a9c-3626-4690-bf5a-3ca2dcab7b41)|-|
+|select PLZ from Kunde;|Zeigt nur die Einträge in der Spalte "PLZ" von Kunde an|![grafik](https://github.com/user-attachments/assets/a9a86718-a699-48bd-8144-e844cf340c82)|-|
+|select KundeNr, PLZ from Kunde;|Zeigt die Einträge der Spalte "KundenNR" & "PLZ" von Kunde zugeordnet an|![grafik](https://github.com/user-attachments/assets/3edc92fb-2b1d-46e0-9d7c-4908d54a2d5a)|-|
+|select KundeNr, PLZ from Kunde WHERE PLZ='91257';|Zeigt die Einträge der Spalte "PLZ" an, die ausschließlich den Wert "91257" haben|![grafik](https://github.com/user-attachments/assets/ff3ec52f-c0e0-4ef2-b200-7c232b8b7cd2)|-|
+|select KundeNr, PLZ from Kunde WHERE PLZ LIKE '91%';|Zeigt nur Einträge der Spalte "PLZ" an, welche mit der Postleitzahl 91* anfangen|![grafik](https://github.com/user-attachments/assets/5da01a31-1b56-4cd2-840b-9677170e9c79)|-|
+|Describe Kunde;|Gibt die Datentypen der database "Kunde" aus|![grafik](https://github.com/user-attachments/assets/c7a5ab00-7084-49fd-95f3-d66b0288076d)|-|
+|Describe -> kunde;|Wir benutzen unseren Befehl, lösen allerdings nicht aus sondern halten SHIFT und drücken ENTER und kommen so in das "->" Menü. Das hilft uns im Anschluss die Aktion zu definieren.|![grafik](https://github.com/user-attachments/assets/52c9364d-8894-4e76-92ad-53939435af94)|-|
+|insert into kunde (Name, Strasse, PLZ, Ort)-> Values ('Tim', 'Talerstrasse 1', '99999', 'Testhausen');|Wir haben unsere Aktion "insert into Kunde" definiert und die entsprechenden "values" eingetragen. Die Werte werden von Spalte 1 nach hinten durch erstellt.|![grafik](https://github.com/user-attachments/assets/a958dc07-5c1b-4750-81e0-2803f1700fe2)|-|
+|Update Kunde Set Ort='Testdorf' where KundeNr=7;|Setzt den Wert "Ort" 'Testdorf' fest für alle Kunden mit der "KundenNr=7". Unbedingt mit WHERE spezifizieren ansonsten verändert der Befehle ALLE ZEILEN in der Spalte.|![grafik](https://github.com/user-attachments/assets/a819b0c1-021f-456b-965e-cd332f584940)|-|
+|delete from Kunde where KundeNr=7;|Löscht einen Datensatz.|![grafik](https://github.com/user-attachments/assets/3e50ebcd-d096-4b82-a075-fbd7eff66722)|-|
 |-|-|-|-|
 |-|-|-|-|
 |-|-|-|-|
 |-|-|-|-|
-|-|-|-|-|
-|-|-|-|-|
-|-|-|-|-|
-|-|-|-|-|
+
+
+
+
+
+
 
 
 ### Datensatz:
