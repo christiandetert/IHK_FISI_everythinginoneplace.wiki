@@ -114,6 +114,59 @@ an die Nachfrager abgeben, nennt sich Gleichgewichtspreis.
 
 ![grafik](https://github.com/user-attachments/assets/cd5c8c3d-4c45-4336-ae38-b6049899b735)
 
+## Nachfrageüberschuss
+
+Ist die Nachfrage nach einem Gut am Markt größer als die angebotene Menge ergibt 
+sich am Markt ein Nachfrageüberschuss, der vermutlich dazu führen wird, dass die 
+Anbieter den Preis erhöhen. Hier spricht man von einem **Verkäufermarkt**.
+
+## Angebotsüberschuss 
+
+Ist das Angebot eines Gutes am Markt größer als die aktuelle Nachfrage, entsteht 
+ein 
+Angebotsüberschuss, der dazu führen wird, dass der Preis des Gutes sinkt. Hier 
+spricht man von einem **Käufermarkt**.
+
+![grafik](https://github.com/user-attachments/assets/59764412-6206-4fe8-9aa1-67e5aad2be4a)
+
+## Veränderung der Nachfrage
+
+Wenn die Nachfrage nach einem Gut steigt (z.B. durch neue Mode, geänderte Lebensumstände oder höheres Einkommen), verschiebt sich die Nachfragekurve nach rechts, was zu einem höheren Gleichgewichtspreis und einer größeren Menge führt. Umgekehrt verschiebt sich die Nachfragekurve bei sinkender Nachfrage nach links, was einen niedrigeren Preis und eine geringere Menge zur Folge hat. Höhere Nachfrage lässt Preise steigen, was weitere Anbieter anzieht und das Angebot erhöht. Sinkende Nachfrage führt zu Preissenkungen und einem geringeren Angebot.
+
+##  Veränderung des Angebots
+
+Ein steigendes Angebot verschiebt die Angebotskurve nach rechts, wodurch der Preis sinkt und die Menge steigt. Ein sinkendes Angebot verschiebt die Linie nach links, was den Preis erhöht und die Menge verringert. Zum Beispiel kann ein verbessertes Verfahren im Weizenanbau zu einem Überangebot führen, wodurch die Anbieter die Preise senken müssen. Dies macht den Weizen für mehr Abnehmer attraktiv, wodurch ein neues Gleichgewicht mit einem niedrigeren Preis und höherem Marktvolumen entsteht.
+
+![grafik](https://github.com/user-attachments/assets/43f7cc06-9215-4f40-96bf-2132c6ae12c8)
+
+## Marktformen
+
+Im Zusammenhang mit der Preisbildung werden nach der Anzahl der Anbieter verschiedene Marktformen definiert:
+- Monopol
+- Oligopol
+- Polypol
+
+![grafik](https://github.com/user-attachments/assets/a5d788d7-7bbe-49de-849f-cb98ba0ecab8)
+
+### Monopol
+
+Ein Monopol ist eine Marktsituation, in welcher nur ein einzelner Anbieter oder viele Nachfragende die Preise kontrollieren kann. Hier wird nach Angebots- und Nachfragemonopolen unterschieden, im Angebotsmonopol ist nur ein einziger Anbieter vorhanden, der den Markt in diesem Fall beherrscht. 
+Im Nachfragemonopol dagegen gibt es nur einen einzelnen Abnehmer, dieser kann dem Produzenten bestimmte Konditionen auferlegen.
+
+### Oligopol
+
+Die Oligopole werden ähnlich wie die Monopole differenziert; hier wird in verschiedenen Märkten mit wenigen Anbietern und einer großen Anzahl von 
+Nachfragenden, das bedeutet Angebotsoligopol, oder mit wenigen Nachfragenden und mehreren Anbietern, das bedeutet Nachfrageoligopol, unterschieden. Beim 
+Duopol wird von zwei Anbietern oder zwei Nachfragenden gesprochen. Ein homogenes Oligopol bedeutet, dass die angebotenen Produkte gleichwertig sind, 
+obwohl sie von verschiedenen Anbietern stammen. Ein heterogenes Oligopol besteht dann, wenn die Waren nur begrenzt durch andere Produkte ersetzt werden 
+können.
+
+### Polygopol
+
+Polypol wird ein überwiegend freier Markt genannt, auf dem sich zahlreiche Anbieter mit vielen Produkten um möglichst viele Abnehmer bemühen. Hier gibt es optimale Voraussetzungen für die freie Marktwirtschaft, daraus resultiert die Regulation von Voraussetzungen für die freie Marktwirtschaft, daraus resultiert die Regulation von Preisen und der Qualität der Produkte. Diese Situation wird auch als vollkommener Markt genannt.
+
+![grafik](https://github.com/user-attachments/assets/18d34479-817b-4d95-bcf1-8f1699bf44bd)
+
 
 
 # Begriffe, Vokabeln & Abkürzungen:
