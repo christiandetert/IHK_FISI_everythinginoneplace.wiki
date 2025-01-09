@@ -10,6 +10,58 @@ Der Begriff Datenbank (im Sinne von DBMS und Daten) ist von Datenbankanwendungen
 
 Manchmal werden auch thematisch zusammenhängende Dateien als "Datenbank" bezeichnet, selbst wenn sie nicht von einem Datenbanksystem verwaltet werden, was jedoch nicht korrekt ist.
 
+
+1. Grundlagen der Datenbanken
+
+    Begriffserklärung: Was ist eine Datenbank und welche Typen gibt es (relationale, NoSQL, etc.)?
+
+    Architektur: Aufbau und Komponenten, z. B. DBMS und Datenbank an sich
+
+2. Relationale Datenbanken
+
+    Datenbankmodell: Tabellen, Zeilen, Spalten, Beziehungen
+
+    Schlüsselkonzepte: Primärschlüssel, Fremdschlüssel, Indizes
+
+    Normalisierung: Normalformen (1NF, 2NF, 3NF) und deren Bedeutung zur Vermeidung von Redundanzen
+
+3. SQL (Structured Query Language)
+
+    Grundlagen: SELECT, INSERT, UPDATE, DELETE
+
+    Joins: INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN
+
+    Abfragen: Aggregatfunktionen (COUNT, SUM, AVG), GROUP BY, HAVING
+
+    Transaktionen: BEGIN, COMMIT, ROLLBACK
+
+    Stored Procedures und Trigger: Was sind sie und wann werden sie verwendet?
+
+4. Datenbankdesign
+
+    ER-Modell: Entity-Relationship-Diagramme, Entitäten, Attribute, Beziehungen
+
+    Design-Fallstricke: Häufige Fehler und deren Vermeidung
+
+5. Verwaltung und Wartung
+
+    Backup und Recovery: Strategien und Tools zur Datensicherung und Wiederherstellung
+
+    Optimierung: Abfrageoptimierung, Indexverwaltung, Performance-Tuning
+
+    Sicherheitskonzepte: Zugriffsrechte, Datenverschlüsselung, Integrität
+
+6. Praktische Anwendungen
+
+    Datenbankanwendungen: Typische Anwendungen wie CRM-Systeme, ERP-Systeme
+
+    Fallbeispiele: Anwendungsfälle und deren Umsetzung, wie z.B. Auftragsverwaltung, Kundenverwaltung.
+
+7. Weitere Ressourcen und Lernmaterialien
+
+    Übungsaufgaben und Prüfungen: Alte Prüfungen und Übungsaufgaben
+
+
 ## Setup
 
 - Installation von XAMPP
