@@ -61,6 +61,74 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 * Liefert wichtige Zahlenmaterial für betriebliche Entscheidungen (Jetzt und in Zukunft)
 
 
+## Quantitativer und Qualitativer Angebotsvergleich
+
+### Quantitativer Angebotsvergleich:
+
+Ein quantitativer Angebotsvergleich betrachtet vor allem die messbaren und zählbaren Aspekte der Angebote. Hier einige Beispiele:
+
+- Preis: Vergleich der Preise zwischen verschiedenen Anbietern.
+- Mengenrabatte: Wenn größere Mengen gekauft werden, welche Rabatte gibt es?
+- Lieferkosten: Unterscheidung der unterschiedlichen Lieferbedingungen und -kosten.
+- Zahlungsbedingungen: Gibt es Skonto, Zahlungsfristen oder Ratenzahlungen?
+
+Es handelt sich also um eine eher objektive und zahlenbasierte Analyse der Angebote.
+
+### Qualitativer Angebotsvergleich:
+
+Ein qualitativer Angebotsvergleich fokussiert sich auf die nicht messbaren oder schwieriger zu bestimmenden Aspekte der Angebote, wie:
+
+- Qualität der Ware/Dienstleistung: Welche Materialien werden verwendet? Wie ist die Verarbeitungsqualität?
+- Reputation des Anbieters: Wie bekannt und angesehen ist der Anbieter?
+- Kundendienst: Wie gut ist der Kundensupport? Gibt es einen 24/7-Service?
+- Garantiebedingungen und Kulanzregelungen: Welche Garantien und Kulanzregelungen werden angeboten?
+
+### Nutzwertanalyse
+
+Die Nutzenwertanalyse (NWA) ist eine Methode, die besonders hilfreich ist, wenn du qualitative und quantitative Aspekte von Angeboten kombinieren und bewerten möchtest. Diese Methode wird oft verwendet, um eine fundierte Entscheidung zu treffen, indem sie verschiedene Kriterien systematisch bewertet und gewichtet. 
+
+### Schritte der Nutzenwertanalyse:
+
+1. Kriteriensammlung: Zuerst sammelst du alle relevanten Kriterien, die für deine Entscheidung wichtig sind. Diese können sowohl quantitative (z.B. Preis) als auch qualitative (z.B. Qualität des Kundendienstes) Aspekte umfassen. 
+2. Gewichtung: Jedes Kriterium wird nach seiner Wichtigkeit gewichtet. Dies erfolgt meist durch Prozentsätze, die zusammen 100% ergeben. 
+3. Bewertung der Angebote: Jedes Angebot wird für jedes Kriterium bewertet. Dies kann zum Beispiel auf einer Skala von 1 bis 5 erfolgen.
+4. Berechnung des Nutzenwerts: Für jedes Angebot wird der Nutzenwert berechnet, indem die Bewertung mit der Gewichtung multipliziert und alle Ergebnisse summiert werden.
+5. Vergleich: Abschließend vergleichst du die Nutzenwerte der verschiedenen Angebote, um das beste Gesamtpaket zu identifizieren.
+
+Beispiel:
+
+Kriterien | Gewichtung % | Angebot A | Angebot B | Angebot C
+-- | -- | -- | -- | --
+Preis | 30 | 4 (1.2) | 3 (0.9) | 5 (1.5)
+Qualität | 25 | 4 (1.0) | 5 (1.25) | 3 (0.75)
+Kundendienst | 20 | 5 (1.0) | 4 (0.8) | 3 (0.6)
+Lieferzeit | 15 | 3 (0.45) | 4 (0.6) | 3 (0.45)
+Garantie | 10 | 5 (0.5) | 4 (0.4) | 3 (0.3)
+
+</div><div></div></div><p><span><strong>Gesamtnutzenwert</strong> für jedes Angebot:</span></p><ul><li><p><span>Angebot A: 4.15</span></p></li><li><p><span>Angebot B: 3.95</span></p></li><li><p><span>Angebot C: 3.60</span></p></li></ul> In diesem Beispiel hat Angebot A den höchsten Gesamtnutzenwert und wäre daher die beste Wahl.
+
+### Übung aus dem Unterricht:
+
+![grafik](https://github.com/user-attachments/assets/488cdf97-0378-43b4-bc5e-9fbd8eac7afd)
+
+Quantitativer Vergleich:
+Der Gewinner wird einfach ermittelt, indem wir den Bezugspreis errechnet haben und somit tassen-plus mit dem niedrigsten Wert gewonnen hat.
+
+Qualitativer Vergleich:
+Wir haben den Gewinner ermittelt, indem wir eine Gewichtung in % festgelegt haben (muss insgesamt 100% ergeben) und dann die Gewichtung mit der Schulnote multipliziert haben. Der Gewinner ist in dem Fall der Kandidat mit den wenigsten Punkten, Kandidat tassen-plus mit 102 Punkten.
+
+_Die Noten für die Qualität, Lieferzeit, Nachhaltigkeit, Service und Lieferantenbeziehungen wurde im Unterricht frei erfunden und gehen nicht aus der Ausgabe hervor._
+ 
+![grafik](https://github.com/user-attachments/assets/d65960a5-6642-496b-b733-a21474f8ae92)
+
+Quantitativer Vergleich:
+Erneut ermitteln wir den Gewinner, indem wir den Bezugspreis errechnen und in dem Fall hat pusemuckel mit dem niedrigsten Wert den Zuschlag erhalten.
+
+Qualitativer Vergleich:
+Wir haben den Gewinner ermittelt, indem wir eine Gewichtung in % festgelegt haben (muss insgesamt 100% ergeben) und dann die Gewichtung mit der Schulnote multipliziert und durch 100 geteilt haben. Der Gewinner ist in dem Fall der Kandidat mit der besten "Note", tassen-plus mit 1,51.
+
+_Die Noten für die Qualität, Lieferzeit, Nachhaltigkeit, Service und Lieferantenbeziehungen wurde im Unterricht frei erfunden und gehen nicht aus der Ausgabe hervor._
+
 # Markt & Marktarten
 
 ## Allgemeine Beschreibung
