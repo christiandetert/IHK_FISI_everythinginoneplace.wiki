@@ -1,6 +1,6 @@
 # Überblick
 
-## Bestandteile des Rechnungswesens
+# Bestandteile des Rechnungswesens
 | Finanzbuchhaltung | Kosten- und Leistungsrechnung | Statistik / Analyse | Planung |
 | --- | --- | --- | --- |
 | Geschäftsbuchführung | Kostenleistungsrechnung | betriebswirtschaftliche Auswertung | Controlling |
