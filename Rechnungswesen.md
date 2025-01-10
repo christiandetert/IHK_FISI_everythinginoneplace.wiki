@@ -111,20 +111,20 @@ Garantie | 10 | 5 (0.5) | 4 (0.4) | 3 (0.3)
 
 ![grafik](https://github.com/user-attachments/assets/488cdf97-0378-43b4-bc5e-9fbd8eac7afd)
 
-Quantitativer Vergleich:
+**Quantitativer Vergleich:**
 Der Gewinner wird einfach ermittelt, indem wir den Bezugspreis errechnet haben und somit tassen-plus mit dem niedrigsten Wert gewonnen hat.
 
-Qualitativer Vergleich:
+**Qualitativer Vergleich:**
 Wir haben den Gewinner ermittelt, indem wir eine Gewichtung in % festgelegt haben (muss insgesamt 100% ergeben) und dann die Gewichtung mit der Schulnote multipliziert haben. Der Gewinner ist in dem Fall der Kandidat mit den wenigsten Punkten, Kandidat tassen-plus mit 102 Punkten.
 
 _Die Noten für die Qualität, Lieferzeit, Nachhaltigkeit, Service und Lieferantenbeziehungen wurde im Unterricht frei erfunden und gehen nicht aus der Ausgabe hervor._
  
 ![grafik](https://github.com/user-attachments/assets/d65960a5-6642-496b-b733-a21474f8ae92)
 
-Quantitativer Vergleich:
+**Quantitativer Vergleich:**
 Erneut ermitteln wir den Gewinner, indem wir den Bezugspreis errechnen und in dem Fall hat pusemuckel mit dem niedrigsten Wert den Zuschlag erhalten.
 
-Qualitativer Vergleich:
+**Qualitativer Vergleich:**
 Wir haben den Gewinner ermittelt, indem wir eine Gewichtung in % festgelegt haben (muss insgesamt 100% ergeben) und dann die Gewichtung mit der Schulnote multipliziert und durch 100 geteilt haben. Der Gewinner ist in dem Fall der Kandidat mit der besten "Note", tassen-plus mit 1,51.
 
 _Die Noten für die Qualität, Lieferzeit, Nachhaltigkeit, Service und Lieferantenbeziehungen wurde im Unterricht frei erfunden und gehen nicht aus der Ausgabe hervor._
