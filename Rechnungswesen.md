@@ -61,7 +61,7 @@ Dabei ist strikt zwischen internem und externem Rechnungswesen zu unterscheiden!
 * Liefert wichtige Zahlenmaterial für betriebliche Entscheidungen (Jetzt und in Zukunft)
 
 
-## Quantitativer und Qualitativer Angebotsvergleich
+# Quantitativer und Qualitativer Angebotsvergleich
 
 ### Quantitativer Angebotsvergleich:
 
@@ -132,8 +132,6 @@ _Die Noten für die Qualität, Lieferzeit, Nachhaltigkeit, Service und Lieferant
 # Finanzierungen
 
 ## Überblick
-
-Verstanden! Dann lass uns einen tieferen Blick auf diese beiden Unterscheidungsmethoden werfen.
 
 ### 1. Nach der Rechtstellung des Kapitalgebers:
 
