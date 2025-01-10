@@ -107,6 +107,15 @@ Garantie | 10 | 5 (0.5) | 4 (0.4) | 3 (0.3)
 
 </div><div></div></div><p><span><strong>Gesamtnutzenwert</strong> für jedes Angebot:</span></p><ul><li><p><span>Angebot A: 4.15</span></p></li><li><p><span>Angebot B: 3.95</span></p></li><li><p><span>Angebot C: 3.60</span></p></li></ul> In diesem Beispiel hat Angebot A den höchsten Gesamtnutzenwert und wäre daher die beste Wahl.
 
+
+
+
+- Mögliche Faktoren für eine Bewertung:
+
+![grafik](https://github.com/user-attachments/assets/d6d82b93-3e12-4b11-ada6-b2c41707f88b)
+
+
+
 ### Übung aus dem Unterricht:
 
 ![grafik](https://github.com/user-attachments/assets/488cdf97-0378-43b4-bc5e-9fbd8eac7afd)
