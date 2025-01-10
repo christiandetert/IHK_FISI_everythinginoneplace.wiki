@@ -129,6 +129,114 @@ Wir haben den Gewinner ermittelt, indem wir eine Gewichtung in % festgelegt habe
 
 _Die Noten für die Qualität, Lieferzeit, Nachhaltigkeit, Service und Lieferantenbeziehungen wurde im Unterricht frei erfunden und gehen nicht aus der Ausgabe hervor._
 
+# Finanzierungen
+
+## Überblick
+
+Verstanden! Dann lass uns einen tieferen Blick auf diese beiden Unterscheidungsmethoden werfen.
+
+### 1. Nach der Rechtstellung des Kapitalgebers:
+
+#### **Eigenkapitalfinanzierung:**
+Eigenkapitalfinanzierung bedeutet, dass das Kapital von den Eigentümern oder Gesellschaftern des Unternehmens stammt. Kapitalgeber treten hier als Mitinhaber auf und haben Stimm-, Informations- und Mitbestimmungsrechte.
+* **Aktienemission:** Ausgabe von neuen Aktien zur Kapitalbeschaffung. Aktien können an der Börse gehandelt werden.
+* **Beteiligungskapital:** Direkte Beteiligungen, bei der Investoren Anteile am Unternehmen erhalten.
+* **Einlagenfinanzierung:** Eigenkapital wird von den Eigentümern direkt eingebracht (z.B. durch zusätzliche Einlagen der Gesellschafter).
+
+#### **Fremdkapitalfinanzierung:**
+Fremdkapitalfinanzierung bedeutet, dass das Kapital von externen Kreditgebern stammt. Kapitalgeber haben hier keine Mitspracherechte, sondern verlangen in der Regel Zinsen und Rückzahlung des Kapitals.
+* **Darlehen/Kredite:** Geld, das von Banken oder anderen Kreditinstituten geliehen wird.
+* **Anleihen:** Kapitalbeschaffung durch Begebung von Schuldverschreibungen.
+* **Lieferantenkredite:** Lieferanten gewähren Zahlungsziele, die einem Kredit gleichkommen.
+* **Leasing:** Nutzungsrecht an einem Objekt gegen regelmäßige Leasingraten.
+
+### 2. Nach der Kapitalherkunft:
+
+#### **Außenfinanzierung:**
+Außenfinanzierung bezieht sich auf Kapital, das von externen Quellen stammt, egal ob als Eigenkapital oder Fremdkapital.
+- **Eigenkapital:** Kapital von externen Investoren und Aktionären.
+- **Fremdkapital:** Kapital durch Kredite, Anleihen, Lieferantenkredite und Leasing.
+
+#### **Innenfinanzierung:**
+Innenfinanzierung bedeutet, dass Kapital aus innerhalb des Unternehmens generiert wird.
+- **Selbstfinanzierung:** Gewinne, die im Unternehmen einbehalten (thesauriert) werden.
+- **Abschreibungsgegenwerte:** Mittel, die durch Abschreibungen freigesetzt und für neue Investitionen verwendet werden.
+- **Vermögensumschichtungen:** Verkauf von nicht betriebsnotwendigen Vermögenswerten oder Nutzung von Rückstellungen zur Finanzierung.
+
+### Vergleich:
+
+| Unterscheidung   | Eigenkapitalfinanzierung | Fremdkapitalfinanzierung | Außenfinanzierung | Innenfinanzierung |
+|------------------|--------------------------|--------------------------|-------------------|-------------------|
+| Kapitalherkunft  | Unternehmensinhaber      | Externe Kreditgeber      | Extern            | Intern            |
+| Mitspracherechte | Ja                       | Nein                     | Unabhängig        | Unabhängig        |
+| Rückzahlungsverpflichtung | Nein             | Ja                       | Unabhängig        | Nein              |
+
+Durch diese Unterscheidung ergeben sich verschiedene Finanzierungsmöglichkeiten, die je nach rechtlichem Rahmen und Kapitalherkunft variieren können.
+
+Auszug aus dem Unterricht:
+
+![grafik](https://github.com/user-attachments/assets/2b287964-053a-43f7-8036-0da9ee1859d5)
+
+## Finanzierungsanlässe
+
+### Unternehmensfinanzierungen:
+
+- Gründungsfinanzierung:
+
+  - Notwendig, um ein neues Unternehmen zu gründen.
+  - Schließt Startkapital für Betriebsmittel, erste Investitionen und Anlaufkosten ein.
+
+- Wachstumsfinanzierung:
+
+  - Benötigt, wenn ein Unternehmen expandieren möchte.
+  - Finanzierung von neuen Filialen, Erhöhung der Produktionskapazität, Markteintritt in neue Regionen oder Länder.
+
+- Projektfinanzierung:
+
+  - Finanzierung spezifischer Projekte, die oft außerhalb des laufenden Geschäftes stehen.
+  - Beispiele: Infrastrukturprojekte, Bau von neuen Anlagen, Entwicklung von neuen Produktlinien.
+
+- Umstrukturierungsfinanzierung:
+
+  - Notwendig, wenn ein Unternehmen seine Struktur ändern oder sanieren muss.
+  - Schließt Fusionen, Übernahmen, Abspaltungen oder Sanierungsmaßnahmen ein.
+
+- Liquiditätsfinanzierung:
+
+  - Dient zur Sicherung der finanziellen Flexibilität des Unternehmens.
+  - Kurzfristige Finanzierung zur Überbrückung von Liquiditätsengpässen, wie z.B. durch Überziehungskredite oder Factoring.
+
+- Modernisierungsfinanzierung:
+
+  - Benötigt, um bestehende Anlagen, Technologien oder Prozesse zu modernisieren.
+  - Verbesserung der Effizienz und Wettbewerbsfähigkeit durch Investitionen in neue Technologien.
+
+### Finanzierungsanlässe für Privatpersonen:
+
+- Konsumfinanzierung:
+
+  - Finanzierung größerer Anschaffungen wie Autos, Haushaltsgeräte oder Elektronik.
+  - Beispiele: Konsumentenkredite, Ratenzahlungen.
+
+- Bildungsfinanzierung:
+  - Notwendig, um Bildung und Ausbildung zu finanzieren.
+  - Beispiele: Studienkredite, Bildungskredite.
+
+- Immobilienfinanzierung:
+
+  - Finanzierung des Erwerbs, Baus oder der Renovierung von Immobilien.
+  - Beispiele: Baufinanzierungen, Hypothekendarlehen.
+
+- Gründungsfinanzierung:
+
+  - Notwendig, wenn eine Privatperson ein eigenes Unternehmen gründen möchte.
+  - Schließt Startkapital für Betriebsmittel, erste Investitionen und Anlaufkosten ein.
+
+- Kapitalanlagefinanzierung:
+
+  - Finanzierung von Anlageobjekten oder Wertpapieren.
+  - Beispiele: Wertpapierkredite, Investmentfonds.
+
 # Markt & Marktarten
 
 ## Allgemeine Beschreibung
