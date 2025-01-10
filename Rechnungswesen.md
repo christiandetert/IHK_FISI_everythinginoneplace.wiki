@@ -158,7 +158,7 @@ Eigenkapitalfinanzierung bedeutet, dass das Kapital von den Eigentümern oder Ge
 - Bilanzielle Abbildung:
   - Kapitalgesellschaften (z.B. AG oder GmbH) bilanzieren Eigenkapital unter „Gezeichnetes Kapital“, „Kapitalrücklage“, „Gewinnrücklagen“, „Gewinn-/Verlustvortrag“, „Jahresüberschuss/-fehlbetrag“.
 
-### **Fremdkapitalfinanzierung:**
+#### **Fremdkapitalfinanzierung:**
 
 Fremdkapitalfinanzierung bedeutet, dass das Kapital von externen Kreditgebern stammt. Kapitalgeber haben hier keine Mitspracherechte, sondern verlangen in der Regel Zinsen und Rückzahlung des Kapitals.
 * **Darlehen/Kredite:** Geld, das von Banken oder anderen Kreditinstituten geliehen wird.
@@ -203,7 +203,7 @@ Innenfinanzierung bedeutet, dass Kapital aus innerhalb des Unternehmens generier
 - **Abschreibungsgegenwerte:** Mittel, die durch Abschreibungen freigesetzt und für neue Investitionen verwendet werden.
 - **Vermögensumschichtungen:** Verkauf von nicht betriebsnotwendigen Vermögenswerten oder Nutzung von Rückstellungen zur Finanzierung.
 
-### Vergleich:
+#### Vergleich:
 
 | Unterscheidung   | Eigenkapitalfinanzierung | Fremdkapitalfinanzierung | Außenfinanzierung | Innenfinanzierung |
 |------------------|--------------------------|--------------------------|-------------------|-------------------|
