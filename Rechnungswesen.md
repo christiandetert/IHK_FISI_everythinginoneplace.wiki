@@ -1,4 +1,4 @@
-# Überblick
+
 
 # Bestandteile des Rechnungswesens
 | Finanzbuchhaltung | Kosten- und Leistungsrechnung | Statistik / Analyse | Planung |
