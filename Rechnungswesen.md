@@ -138,17 +138,57 @@ Verstanden! Dann lass uns einen tieferen Blick auf diese beiden Unterscheidungsm
 ### 1. Nach der Rechtstellung des Kapitalgebers:
 
 #### **Eigenkapitalfinanzierung:**
+
 Eigenkapitalfinanzierung bedeutet, dass das Kapital von den Eigentümern oder Gesellschaftern des Unternehmens stammt. Kapitalgeber treten hier als Mitinhaber auf und haben Stimm-, Informations- und Mitbestimmungsrechte.
 * **Aktienemission:** Ausgabe von neuen Aktien zur Kapitalbeschaffung. Aktien können an der Börse gehandelt werden.
 * **Beteiligungskapital:** Direkte Beteiligungen, bei der Investoren Anteile am Unternehmen erhalten.
 * **Einlagenfinanzierung:** Eigenkapital wird von den Eigentümern direkt eingebracht (z.B. durch zusätzliche Einlagen der Gesellschafter).
 
-#### **Fremdkapitalfinanzierung:**
+- Eigenfinanzierung im Sinne von Außenfinanzierung:
+  - Bedeutung: Eigenkapitalzuführungen von außen, z.B. durch die Ausgabe von Aktien.
+  - Merkmale: Langfristige Verfügbarkeit, keine Rückzahlungsverpflichtung, Gewinnbeteiligung, Haftung (beschränkt/unbeschränkt), Mitwirkungsrechte und Verlustpuffer.
+- Vorteile:
+  - Haftungssubstanz durch Eigenkapital
+  - Geringere Insolvenzgefahr
+  - Höhere Unabhängigkeit
+
+- Nachteile:
+  - Ausschüttungen mindern nicht den steuerlichen Gewinn.
+  - Höhere Kapitalkosten aufgrund des höheren Risikos.
+- Bilanzielle Abbildung:
+  - Kapitalgesellschaften (z.B. AG oder GmbH) bilanzieren Eigenkapital unter „Gezeichnetes Kapital“, „Kapitalrücklage“, „Gewinnrücklagen“, „Gewinn-/Verlustvortrag“, „Jahresüberschuss/-fehlbetrag“.
+
+### **Fremdkapitalfinanzierung:**
+
 Fremdkapitalfinanzierung bedeutet, dass das Kapital von externen Kreditgebern stammt. Kapitalgeber haben hier keine Mitspracherechte, sondern verlangen in der Regel Zinsen und Rückzahlung des Kapitals.
 * **Darlehen/Kredite:** Geld, das von Banken oder anderen Kreditinstituten geliehen wird.
 * **Anleihen:** Kapitalbeschaffung durch Begebung von Schuldverschreibungen.
 * **Lieferantenkredite:** Lieferanten gewähren Zahlungsziele, die einem Kredit gleichkommen.
 * **Leasing:** Nutzungsrecht an einem Objekt gegen regelmäßige Leasingraten.
+
+Bedeutung: Kapitalzuführungen, bei denen die Kapitalgeber Gläubiger des Unternehmens werden.
+
+- Merkmale:
+  - Befristete Kapitalüberlassung
+  - Rückzahlungsverpflichtung
+  - Fester Anspruch auf Zins und Tilgung
+  - Keine Mitwirkungsrechte
+- Sicherheiten und Rang:
+  - Bei Fremdfinanzierung oft Sicherheiten erforderlich (z.B. Grundschuld).
+  - Fremdkapital steht im Rang vor Eigenkapital, d.h. es wird zuerst bedient im Falle einer Insolvenz.
+- Vorteile:
+  - Zinszahlungen mindern den steuerlichen Gewinn als Betriebsausgaben.
+- Nachteile:
+  - Höheres Unternehmensrisiko bei steigender Fremdkapitalfinanzierung.
+  - Gefahr der Überschuldung erhöht sich.
+- Bilanzielle Abbildung: 
+  - Verbindlichkeiten gemäß § 266 Abs. 3 C. HGB.
+- Kreditarten:
+  - Anleihe/Schuldverschreibung
+  - Bankkredit
+  - Factoring
+  - Leasing
+  - Lieferantenkredit und mehr.
 
 ### 2. Nach der Kapitalherkunft:
 
@@ -173,9 +213,49 @@ Innenfinanzierung bedeutet, dass Kapital aus innerhalb des Unternehmens generier
 
 Durch diese Unterscheidung ergeben sich verschiedene Finanzierungsmöglichkeiten, die je nach rechtlichem Rahmen und Kapitalherkunft variieren können.
 
+
+
 Auszug aus dem Unterricht:
 
 ![grafik](https://github.com/user-attachments/assets/2b287964-053a-43f7-8036-0da9ee1859d5)
+
+
+Ein Unternehmen hat folgende verkürzte Bilanz (Angaben in Tausend Euro)
+
+Aktiva | € | Passiva | €
+-- | -- | -- | --
+Anlagevermögen |   | Eigenkapital |  
+Maschinen | 800 | Gezeichnetes Kapital | 400
+Umlaufvermögen |   | Fremdkapital |  
+Vorräte | 200 | Bankdarlehen | 600
+Bilanzsumme | 1.000 |   | 1.000
+
+### Mittelverwendung
+
+Die Aktivseite der Bilanz zeigt, wie die Mittel verwendet wurden:
+- Maschinen: 800 Tausend Euro
+- Vorräte: 200 Tausend Euro
+
+### Mittelherkunft
+Die Passivseite der Bilanz zeigt, woher die Mittel stammen:
+- Eigenkapital: 400 Tausend Euro
+- Bankdarlehen: 600 Tausend Euro
+
+### Fristigkeit der Finanzierung
+Je nach Dauer der Finanzierungsverfügbarkeit unterscheidet man:
+- Unbefristet: Eigenkapital
+- Befristet:
+  - Kurzfristig: Bis zu 1 Jahr (z.B. Verbindlichkeiten aus Lieferungen und Leistungen)
+  - Mittelfristig: 1 bis 5 Jahre (z.B. Darlehen)
+  - Langfristig: Mehr als 5 Jahre (z.B. Hypotheken)
+
+### Aufgaben der Finanzierung
+- Zentrale Aufgaben der Finanzierung umfassen:
+  - Beschaffung finanzieller Mittel
+  - Finanzplanung
+  - Optimierung der Kapitalstruktur
+  - Controlling (z.B. Überwachung der Kapitalkosten)
+
 
 ## Finanzierungsanlässe
 
