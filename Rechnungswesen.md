@@ -105,12 +105,14 @@ Kundendienst | 20 | 5 (1.0) | 4 (0.8) | 3 (0.6)
 Lieferzeit | 15 | 3 (0.45) | 4 (0.6) | 3 (0.45)
 Garantie | 10 | 5 (0.5) | 4 (0.4) | 3 (0.3)
 
-</div><div></div></div><p><span><strong>Gesamtnutzenwert</strong> für jedes Angebot:</span></p><ul><li><p><span>Angebot A: 4.15</span></p></li><li><p><span>Angebot B: 3.95</span></p></li><li><p><span>Angebot C: 3.60</span></p></li></ul> In diesem Beispiel hat Angebot A den höchsten Gesamtnutzenwert und wäre daher die beste Wahl.
+**Gesamtnutzenwert** für jedes Angebot
+- Angebot A: 4.15
+- Angebot B: 3.95
+- Angebot C: 3.60
 
+In diesem Beispiel hat Angebot A den höchsten Gesamtnutzenwert und wäre daher die beste Wahl.
 
-
-
-- Mögliche Faktoren für eine Bewertung:
+Mögliche Faktoren für eine Bewertung:
 
 ![grafik](https://github.com/user-attachments/assets/d6d82b93-3e12-4b11-ada6-b2c41707f88b)
 
